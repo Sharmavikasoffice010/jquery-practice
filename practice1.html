@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery Practice</title>
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    #box {
+      width: 200px;
+      height: 200px;
+      background-color: skyblue;
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>jQuery Practice</h1>
+  <button id="toggleBtn">Toggle Box</button>
+
+  <div id="box"></div>
+
+  <!-- jQuery Script -->
+  <script>
+    $(document).ready(function() {
+      $("#toggleBtn").click(function() {
+        $("#box").fadeToggle("slow");
+      });
+    });
+  </script>
+
+</body>
+</html>
